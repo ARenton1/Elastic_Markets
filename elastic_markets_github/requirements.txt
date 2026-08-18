@@ -1,0 +1,11 @@
+# Versions are the ones this project was actually run and tested against.
+# Anything reasonably recent should work: nothing here uses a new API.
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.0
+
+# Only imported inside download_market_data(), so the synthetic pipeline and the
+# whole test suite run without it and without a network connection.
+yfinance==1.4.1
